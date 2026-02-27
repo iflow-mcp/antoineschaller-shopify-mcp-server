@@ -1,11 +1,11 @@
 {
-  "name": "@akson/mcp-shopify",
+  "name": "@iflow-mcp/antoineschaller-shopify-mcp-server",
   "version": "1.0.3",
   "description": "A comprehensive Model Context Protocol (MCP) server for Shopify Admin API integration",
   "type": "module",
   "main": "index.js",
   "bin": {
-    "mcp-shopify": "./bin/shopify-mcp-server.js"
+    "iflow-mcp-antoineschaller-shopify-mcp-server": "./bin/shopify-mcp-server.js"
   },
   "scripts": {
     "test": "node test.js"
